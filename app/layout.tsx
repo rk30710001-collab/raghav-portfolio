@@ -29,6 +29,9 @@ export const metadata: Metadata = {
     "Portfolio",
   ],
   authors: [{ name: "Raghav Singh" }],
+  verification: {
+    google: "8J0BPKsLaWzxhDJGxhuhxmW0Ex8JXhZ5NYjObZlJS20",
+  },
   openGraph: {
     title: "Raghav Singh | Full Stack Developer",
     description:
